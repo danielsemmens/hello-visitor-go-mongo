@@ -1,0 +1,17 @@
+# Built binaries
+/bin/
+/server
+
+# Test and coverage output
+*.test
+*.out
+coverage.*
+
+# Local environment files (example.env is committed)
+.env
+*.env
+!example.env
+
+# Editors and OS
+.idea/
+.DS_Store

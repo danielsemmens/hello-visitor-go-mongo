@@ -1,7 +1,7 @@
 # 0001 — Go skeleton with a health endpoint
 
 - **Repo:** hello-visitor-go-mongo
-- **Status:** Approved
+- **Status:** Done
 - **Date:** 2026-12-06
 - **Commit message:** `0001-skeleton: feat(skeleton): add Go module, /health endpoint, README and license`
 
